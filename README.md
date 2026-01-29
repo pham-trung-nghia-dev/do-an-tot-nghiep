@@ -4,7 +4,7 @@
 
 **E-WARD** là hệ thống quản lý thủ tục hành chính trực tuyến được phát triển cho Ủy ban nhân dân Phường ABC, thuộc Đại học Công nghiệp TP.HCM. Hệ thống cho phép công dân thực hiện các thủ tục hành chính trực tuyến một cách nhanh chóng, tiện lợi và minh bạch.
 
-🌐 **Website:** [https://ewardabc.online/](https://ewardabc.online/)
+
 
 ## 🎯 Mục tiêu
 
@@ -481,7 +481,6 @@ Sinh viên: Phạm Trung Nghĩa
 Nếu có thắc mắc hoặc cần hỗ trợ, vui lòng liên hệ:
 
 - **Email:** Phamtrungnghia15082003@gmail.com
-- **Website:** [https://ewardabc.online/](https://ewardabc.online/)
 
 ---
 
