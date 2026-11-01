@@ -1,10 +1,17 @@
 # HỆ THỐNG QUẢN LÝ THỦ TỤC HÀNH CHÍNH TRỰC TUYẾN - E-WARD
 
+> 🌐 **Website chính thức:** [https://ewardabc.online/](https://ewardabc.online/)  
+> 🔗 **Demo Trực Tuyến:** [![Website](https://img.shields.io/badge/Demo-ewardabc.online-blue?style=flat-square&logo=google-chrome)](https://ewardabc.online/)
+
+---
+
 ## 📋 Giới thiệu
 
 **E-WARD** là hệ thống quản lý thủ tục hành chính trực tuyến được phát triển cho Ủy ban nhân dân Phường ABC, thuộc Đại học Công nghiệp TP.HCM. Hệ thống cho phép công dân thực hiện các thủ tục hành chính trực tuyến một cách nhanh chóng, tiện lợi và minh bạch.
 
+- **Truy cập hệ thống:** [https://ewardabc.online/](https://ewardabc.online/)
 
+---
 
 ## 🎯 Mục tiêu
 
@@ -416,7 +423,7 @@
 
 ## 📁 Cấu trúc dự án
 
-```
+```text
 do-an-tot-nghiep/
 ├── app/
 │   ├── Http/
@@ -437,55 +444,3 @@ do-an-tot-nghiep/
 │   └── web.php              # Định nghĩa routes
 ├── public/                  # Files công khai
 └── config/                  # Cấu hình
-```
-
----
-
-## 🚀 Cài đặt và chạy dự án
-
-### Yêu cầu hệ thống:
-- PHP >= 8.2
-- MySQL >= 5.7
-- Redis
-- Composer
-- Node.js & NPM
-
-## 👤 Tài khoản mặc định
-
-Bạn có thể đăng nhập với các tài khoản cán bộ như sao:
-
-- **Quản trị viên:** admin@gmail.com / Phamtrungnghia123@
-- **Cán bộ một cửa:** canbo1@gmail.com / Phamtrungnghia123@
-- **Cán bộ thụ lý:** canbo2@gmail.com / Phamtrungnghia123@
-- **Lãnh đạo:** lanhdao@gmail.com / Phamtrungnghia123@
-- **Kios:** kiosk@gmail.com / Phamtrungnghia123@
-
----
-
-## 📝 License
-
-Dự án này được phát triển cho mục đích học tập và nghiên cứu.
-
----
-
-## 👨‍💻 Tác giả
-
-Sinh viên: Phạm Trung Nghĩa  
-**Trường:** Đại học Công nghiệp TP.HCM  
-**Năm:** 2024-2025
-
----
-
-## 📞 Liên hệ
-
-Nếu có thắc mắc hoặc cần hỗ trợ, vui lòng liên hệ:
-
-- **Email:** Phamtrungnghia15082003@gmail.com
-
----
-
-## 🙏 Lời cảm ơn
-
-Cảm ơn Đại học Công nghiệp TP.HCM và Ủy ban nhân dân Phường ABC đã tạo điều kiện để phát triển dự án này.
-
----
